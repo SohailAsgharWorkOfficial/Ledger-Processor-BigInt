@@ -8,7 +8,27 @@ body { margin: 0; background: #0b1020; color: #e9ecf1; }
 .panel { margin-top: 16px; padding: 16px; border-radius: 12px; border: 1px solid #253054; background: #0f1730; }
 .panel h2 { margin: 0 0 12px 0; font-size: 16px; }
 
-textarea { width: 100%; padding: 12px; border-radius: 10px; border: 1px solid #2a3763; background: #0b1020; color: #e9ecf1; }
+textarea {
+  width: 97%;
+  min-height: 220px;
+  padding: 14px 16px;
+  border-radius: 12px;
+  border: 1px solid #2a3763;
+  background: linear-gradient(180deg, #0b1020, #0e1633);
+  color: #e9ecf1;
+
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+    "Liberation Mono", "Courier New", monospace;
+  font-size: 14px;
+  line-height: 1.55;
+
+  resize: none;
+  outline: none;
+}
+
+textarea::placeholder {
+  color: #7f8bb3;
+}
 input, select { margin-left: 8px; padding: 8px; border-radius: 10px; border: 1px solid #2a3763; background: #0b1020; color: #e9ecf1; }
 
 .row { display: flex; gap: 10px; margin-top: 10px; align-items: center; }
